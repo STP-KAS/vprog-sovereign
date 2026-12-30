@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # vprog-sovereign
 
 A lab for one sovereign app on the vprogs shape. [DISCLAIMER.md](DISCLAIMER.md).
@@ -30,3 +34,12 @@ cargo run --example town
 | biryukovmaxim/vprog-tictactoe master | `f93e52fe` (root lock `cc0d54bc`, guest lock `04cfb0ae`) | `fe6b0e85` (13 commits behind) |
 
 The guest lock and the root lock are not one pin. This crate does not submit to https://vprogs-tt.izio.fr/.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
