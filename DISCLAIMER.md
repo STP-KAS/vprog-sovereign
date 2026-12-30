@@ -1,9 +1,20 @@
 # Disclaimer
 
-This crate is a lab model of the shape described in Maksim Biriukov's 9 October 2026 workshop, [vprogs: a based rollup on Kaspa](https://biryukovmaxim.github.io/vprogs-workshop/).
+**Experimental only. Not a product.**
 
-It is not kaspanet/vprogs. It does not load an ELF, produce a RISC0 receipt, speak to a node, or spend a coin. The digest is a lab SHA-256 tree, not the framework sparse Merkle tree. A passing test is not a testnet-10 settlement and not a mainnet fact.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-The LUMBRIDGE notes in [MAP.md](MAP.md) are a proposition for the square at sixpack.wtf. They do not change that page, do not open its spend gate, and do not deploy a covenant.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-Not Kaspa core. Not an audit. Not a product.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
